@@ -1,0 +1,18 @@
+version: "3.1.1"
+display_name: "保标·税务招采天眼"
+display_name_en: "Tax Procurement Radar"
+short_description: "筛选税务机关采购与涉税服务招标，提取范围资质节点并保留原文来源"
+description: "面向税务软件、涉税专业服务、财税咨询及相关供应商，检索税务机关采购与涉税服务招标，区分采购主体和采购内容，默认近30天先看首页，保留原文链接并说明覆盖限制；不提供个案税务意见，也不把普通财务采购或税务关键词命中视为有效商机。"
+default_prompt: "使用 $tax-procurement-radar 检索税务机关采购和涉税服务公告，默认近30天先看首页，区分采购人类型与采购品类，提取范围、预算口径、资格节点及原文链接；税务合规结论标注需核验。"
+examples_zh:
+  - "查全国近30天税务机关的信息化和软件运维采购公告，先展示首页，排除仅提到税费但与税务产品服务无关的项目。"
+  - "筛选江苏涉税鉴证、税务咨询和纳税服务外包采购，提取服务范围、人员资质要求、预算口径、截止时间和原文链接。"
+  - "把这批公告按税务软件/系统、涉税专业服务、咨询培训和设备运维分类，区分采购人是税务机关还是其他单位，并列待核验项。"
+examples_en:
+  - "Find tax-authority IT and software maintenance tenders nationwide from the past 30 days, starting with the first page and excluding notices that merely mention taxes."
+  - "Screen Jiangsu tenders for tax assurance, tax advisory, and outsourced tax services, extracting scope, staff credentials, budget basis, deadlines, and source links."
+  - "Classify these notices into tax software or systems, professional tax services, advisory or training, and equipment maintenance; distinguish tax-authority buyers from other organizations and flag verification gaps."
+interface:
+  display_name: "保标·税务招采天眼"
+  short_description: "筛选税务机关采购与涉税服务招标，提取范围资质节点并保留原文来源"
+  default_prompt: "使用 $tax-procurement-radar 检索税务机关采购和涉税服务公告，默认近30天先看首页，区分采购人类型与采购品类，提取范围、预算口径、资格节点及原文链接；税务合规结论标注需核验。"
